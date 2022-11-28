@@ -8,3 +8,5 @@ Make sure to mark your changes in comments so I can know if someone is messing w
 
 To make a module to mess with stuff:
 Download the URIWorking folder, go into the Modules folder, and edit Testmodule.cs
+
+We (I) am figuring out how to get the project to work outside of just console c#
